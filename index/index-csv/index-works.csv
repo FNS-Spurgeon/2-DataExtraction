@@ -41,8 +41,8 @@ works,editionsCompleteWorks,,Chaucer,1898,III,150-151
 works,editionsCompleteWorks,,Chaucer,1896,III,150
 works,editionsCompleteWorks,,Düring,1883-6,V,150
 works,lostWorks,,Lydgate,1430,I,36-43
-works,lostWorks,,Warton,1787,I,487
-works,lostWorks,,Ritson,1790,I,491
+works,lostWorks,,Warton,1787,I,486-487
+works,lostWorks,,[Ritson,1790,I,491
 works,anthologies,,Hunt,1835,II,195-196
 works,anthologies,,Unknown,1851,III,8
 works,chronology,,ten Brink,1870,V,147-148
@@ -271,7 +271,7 @@ works,otherSeparateWorks,astrolabe,Stevins,[c. 1555],I,92-93
 works,otherSeparateWorks,astrolabe,Lydgate,1430,I,36-43
 works,otherSeparateWorks,astrolabe,Twyne,1608,I,180-181
 works,otherSeparateWorks,astrolabe,Peacham,1622,I,197
-works,otherSeparateWorks,astrolabe,Henry,1781,I,460
+works,otherSeparateWorks,astrolabe,Henry,1781,I,459-463
 works,otherSeparateWorks,astrolabe,Halliwell,1840,II,227
 works,otherSeparateWorks,astrolabe,Selden,[1612],I,186
 works,otherSeparateWorks,romauntRose,Chaucer,1532,I,78
@@ -382,8 +382,8 @@ works,canterburyTales,nunsPriestTale,Nash,1633,I,205
 works,canterburyTales,nunsPriestTale,Cartwright,[c. 1634],I,206
 works,canterburyTales,nunsPriestTale,Cleveland,[a. 1658],I,235
 works,canterburyTales,nunsPriestTale,Garrick,[c. 1770],I,436
-works,canterburyTales,nunsPriestTale,Johnson,1779-81,I,456
-works,canterburyTales,nunsPriestTale,Bell,[c. 1785],I,481
+works,canterburyTales,nunsPriestTale,Johnson,1779-81,I,456-457
+works,canterburyTales,nunsPriestTale,Unknown,[c. 1785?],I,480-481
 works,canterburyTales,nunsPriestTale,Scott,1808,II,39-41
 works,canterburyTales,nunsPriestTale,Thoms,1844,II,257
 works,canterburyTales,clerkTale,Wright,1867,III,94
@@ -409,7 +409,7 @@ works,canterburyTales,millerTale,Unknown,1791,I,493
 works,canterburyTales,millerTale,reviewed,1792,IB,?
 works,canterburyTales,millerTale,Brathwait,1665,I,242
 works,canterburyTales,millerTale,Rowlands,1620,I,194
-works,canterburyTales,millerTale,Pinkerton,1786,I,485
+works,canterburyTales,millerTale,Pinkerton,1786,I,484-485
 works,canterburyTales,millerTale,Brydges,1812,II,57
 works,canterburyTales,manuscripts,Unknown,[c. 1420],I,26
 works,canterburyTales,manuscripts,Unknown,[c. 1420],I,26
@@ -433,7 +433,7 @@ works,canterburyTales,knightTale,Yart,1753-6,V,29-30
 works,canterburyTales,knightTale,Gomont,1847,V,55-60
 works,canterburyTales,knightTale,Shirley,[a. 1456],I,53-44
 works,canterburyTales,knightTale,Harte,1727,IV,84
-works,canterburyTales,knightTale,Warton,1782,I,470
+works,canterburyTales,knightTale,Warton,1782,I,470-471
 works,canterburyTales,knightTale,Edwards,1566,I,99
 works,canterburyTales,knightTale,Henslowe,1594,I,141
 works,canterburyTales,knightTale,Steevens,1773,IV,94
@@ -445,7 +445,7 @@ works,canterburyTales,knightTale,Skelton,[1507?],I,69
 works,canterburyTales,knightTale,Wyatt,[a. 1542],I,83-84
 works,canterburyTales,knightTale,Bossewell,1572,I,109
 works,canterburyTales,knightTale,Yart,1753-6,V,29-30
-works,canterburyTales,knightTale,Johnson,1779,I,456
+works,canterburyTales,knightTale,Johnson,1779-81,I,456-457
 works,canterburyTales,knightTale,[Eschenburg,1793,V,134-136
 works,canterburyTales,knightTale,Hazlitt,1818,II,98-106
 works,canterburyTales,knightTale,Hunt,1820,II,124-125
@@ -472,7 +472,7 @@ works,canterburyTales,editionsEnglish,Caxton,[c. 1483?],I,61-63
 works,canterburyTales,editionsEnglish,Pynson,[c. 1492],I,64-65
 works,canterburyTales,editionsEnglish,Chaucer,1498,I,65
 works,canterburyTales,editionsEnglish,Pynson,1526,I,75
-works,canterburyTales,editionsEnglish,Tyrwhitt,1775,I,442-446
+works,canterburyTales,editionsEnglish,[Tyrwhitt,1775,I,442-446
 works,canterburyTales,editionsEnglish,Tyrwhitt,1778,I,451
 works,canterburyTales,editionsEnglish,Chaucer,1798,I,500
 works,canterburyTales,editionsEnglish,Cumberland,[1820?],II,121
@@ -505,7 +505,7 @@ works,canterburyTales,frameOrder,Dixon (N. & Q.),1865,III,79
 works,canterburyTales,frameOrder,Bradshaw,1867-71,III,87
 works,canterburyTales,frameOrder,Unknown,1590,I,131-132
 works,canterburyTales,frameOrder,Beaumont,1597,I,146
-works,canterburyTales,frameOrder,Warton,1782,I,470
+works,canterburyTales,frameOrder,Warton,1782,I,470-471
 works,canterburyTales,frameOrder,Stanley,1855,III,27
 works,canterburyTales,frameOrder,Crabbe,1812,II,57-58
 works,canterburyTales,frameOrder,Unknown,1825,II,158
@@ -550,14 +550,14 @@ works,canterburyTales,prologue,F[orgues?],1850,V,61
 works,canterburyTales,prologue,F[orgues],1850,V,124
 works,canterburyTales,prologue,Furnivall,1857,III,37-38
 works,canterburyTales,prologue,Ogle,1739,I,385-386
-works,canterburyTales,prologue,Warton,1774,I,440
+works,canterburyTales,prologue,Warton,1774,I,439-441
 works,canterburyTales,prologue,Blake,1809,II,42-46
 works,canterburyTales,prologue,Hallam,1818,II,97
 works,canterburyTales,prologue,FitzGerald,1851,III,1-3
 works,canterburyTales,prologue,Jusserand,1894,V,97-100
 works,canterburyTales,prologue,Gebhart,1907,V,107-109
 works,canterburyTales,modernizations,Ogle,1741,I,389-390
-works,canterburyTales,modernizations,Lipscomb,1795,I,496-497
+works,canterburyTales,modernizations,[Lipscomb,1795,I,496-497
 works,canterburyTales,modernizations,Unknown,[n.b. 1811],II,56
 works,canterburyTales,modernizations,Horne,1841,II,234-238
 works,canterburyTales,wifeBathTale,Dryden,1700,I,272-285
@@ -589,9 +589,9 @@ works,canterburyTales,sirThopas,Άποδημουντόφιλος,1611,I,185
 works,canterburyTales,sirThopas,Skelton,[c. 1510],IV,10
 works,canterburyTales,sirThopas,Wyatt,[a. 1542],I,83-44
 works,canterburyTales,sirThopas,Thynne,1600,I,165-166
-works,canterburyTales,sirThopas,Hurd,1762,I,422
+works,canterburyTales,sirThopas,[Hurd,1762,I,421-422
 works,canterburyTales,sirThopas,Hurd,1765,IV,93-94
-works,canterburyTales,sirThopas,Percy,1765,I,427-429
+works,canterburyTales,sirThopas,Percy,1765,I,426-429
 works,canterburyTales,sirThopas,Bossewell,1572,I,109
 works,canterburyTales,sirThopas,Spenser,1599,I,161
 works,canterburyTales,sirThopas,Lloyd,1648,IV,71
@@ -631,7 +631,7 @@ works,canterburyTales,criticism,Dryden,1700,I,272-285
 works,canterburyTales,criticism,Jacob,1720,I,349-350
 works,canterburyTales,criticism,[Morell,1737,I,381-382
 works,canterburyTales,criticism,Dryden,1700,I,272-285
-works,canterburyTales,criticism,Warton,1782,I,1470
+works,canterburyTales,criticism,Warton,1782,I,470-471
 works,canterburyTales,criticism,Godwin,1803,II,6-9
 works,canterburyTales,criticism,Crabbe,1812,I,57
 works,canterburyTales,criticism,Mitford,1815,I,72
@@ -674,13 +674,13 @@ works,canterburyTales,canonYeomanTale,Ashmole,1652,I,227
 works,canterburyTales,canonYeomanTale,Unknown,1822,II,140
 works,canterburyTales,squireTale,Ogle,1741,I,389-390
 works,canterburyTales,squireTale,Sterling,1785,I,479
-works,canterburyTales,squireTale,Penn,1794,I,495-496
+works,canterburyTales,squireTale,[Penn,1794,I,495-496
 works,canterburyTales,squireTale,Unknown,1804,II,21
 works,canterburyTales,squireTale,Wharton,1804-5,II,22
 works,canterburyTales,squireTale,Lane,1614,I,189
 works,canterburyTales,squireTale,Chaucer,1687,I,260
 works,canterburyTales,squireTale,Phillips,1675,I,250
-works,canterburyTales,squireTale,Warton,1785,I,479
+works,canterburyTales,squireTale,Warton,1785,I,482
 works,canterburyTales,squireTale,Clough,1858,III,41
 works,canterburyTales,squireTale,Lydgate,[1403?],I,17-18
 works,canterburyTales,squireTale,Lydgate,[c. 1421-5],I,34

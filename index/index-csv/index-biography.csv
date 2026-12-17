@@ -9,7 +9,7 @@ biography,evolution,,Lounsbury,1891,III,140-144
 biography,episodes,diplomatic,Unknown,1359-60,I,1
 biography,episodes,diplomatic,Unknown,1360,I,1
 biography,episodes,diplomatic,Lowth,1759,I,416
-biography,episodes,diplomatic,Warton,1775,I,441
+biography,episodes,diplomatic,Unknown,1775,I,441
 biography,episodes,diplomatic,H,1803,II,9
 biography,episodes,diplomatic,Z,1803,II,14
 biography,episodes,diplomatic,Carey,1808,II,35-37
@@ -49,7 +49,7 @@ biography,episodes,tomb-epitath,[Hatton,1708,I,296
 biography,episodes,tomb-epitath,Strype,1720,I,352
 biography,episodes,tomb-epitath,Dart,1723,I,363-366
 biography,episodes,tomb-epitath,Catling,[c. 1780],IV,96
-biography,episodes,tomb-epitath,Gough,1786- 96,I,483
+biography,episodes,tomb-epitath,[Gough,1786-96,I,483
 biography,episodes,tomb-epitath,Burlington,1779,I,456
 biography,episodes,tomb-epitath,Malcolm,1802,II,4
 biography,episodes,tomb-epitath,L,1808,II,38
@@ -84,7 +84,7 @@ biography,episodes,education,Hazlitt,1826,II,161-162
 biography,episodes,education,Hunt,1835,II,197
 biography,episodes,education,Thynne,1598,I,154
 biography,episodes,education,Fuller,1655,I,230
-biography,episodes,education,Chatterton,1770,I,434
+biography,episodes,education,[Chatterton,[a. 1770,I,432-435
 biography,episodes,education,[De Quincey,1841,II,229-230
 biography,episodes,education,Kingsley,1865,III,77-78
 biography,episodes,education,Lamb,1827,II,165-166
@@ -151,7 +151,7 @@ biography,episodes,other-episodes,Howell,[1679],I,254
 biography,episodes,other-episodes,Jacob,1720,I,349
 biography,episodes,other-episodes,Unknown,1778,I,452-454
 biography,episodes,other-episodes,Wharton,[c. 1687,IV,78-80
-biography,episodes,other-episodes,Unknown,1778,I,453
+biography,episodes,other-episodes,Unknown,1778,I,452-454
 biography,episodes,other-episodes,Clarke,1835,II,194
 biography,episodes,other-episodes,[C]larke,1842,II,244
 biography,episodes,other-episodes,Cunningham,1835,II,194-195
@@ -190,7 +190,7 @@ biography,family,other-holders,Weever,1631,IV,66
 biography,family,other-holders,Pits [or] Pitseus,1613,IV,63-65
 biography,portraits,original,Unknown,1866,III,86
 biography,portraits,original,Eller,1841,II,233
-biography,portraits,original,"""M—s.""",1792,I,493
+biography,portraits,original,M,1792,I,493
 biography,portraits,original,Gray,1760,I,417-418
 biography,portraits,original,Evelyn,1689,I,261
 biography,portraits,original,Hoccleve,1412,I,21-23
@@ -209,7 +209,7 @@ biography,portraits,original,[Procter,1824,II,151-152
 biography,portraits,original,Elmes,1825,II,156
 biography,portraits,original,Spence,1728-58,I,413
 biography,portraits,original,Speght,1598,I,147
-biography,portraits,original,T.,1792,I,494
+biography,portraits,original,T,1792,I,494
 biography,portraits,original,Ellis,1812,II,58
 biography,portraits,original,Ellis,1819,II,115
 biography,portraits,original,Elmes,1825,II,156
@@ -247,7 +247,7 @@ biography,general-accounts,french,Chauffepié,1750,V,27-29
 biography,general-accounts,french,Unknown,1755,V,32-34
 biography,general-accounts,french,[Chaudon,1766,V,34
 biography,general-accounts,french,Feller,1791,V,37
-biography,general-accounts,french,Unknown,1777,I,449
+biography,general-accounts,french,Unknown,1777,I,448
 biography,general-accounts,french,Unknown,1775,V,35-36
 biography,general-accounts,french,Hennet,1806,V,38-39
 biography,general-accounts,french,Suard,1813,V,40-41
@@ -271,10 +271,10 @@ biography,general-accounts,english,Dart,1721,I,358-361
 biography,general-accounts,english,Unknown,1748,I,395-396
 biography,general-accounts,english,Unknown,1753,I,407
 biography,general-accounts,english,Unknown,1761,I,421
-biography,general-accounts,english,Unknown,1766,I,429
+biography,general-accounts,english,Unknown,1766,I,429-30
 biography,general-accounts,english,Berkenhout,1777,I,447
 biography,general-accounts,english,Unknown,1778,I,452-454
-biography,general-accounts,english,Anderson,1793,I,494
+biography,general-accounts,english,[Anderson,1793,I,494
 biography,general-accounts,english,Godwin,1803,II,6-9
 biography,general-accounts,english,Rees,1819,II,118-119
 biography,general-accounts,english,Unknown,1827,II,167-168

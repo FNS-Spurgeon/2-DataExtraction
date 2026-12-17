@@ -26,7 +26,7 @@ criticism,influence,,Wyatt,[a. 1542],IV,12
 criticism,influence,,[Chapman,1606,IV,57-60
 criticism,general,,Webbe,1586,I,129
 criticism,general,,Dryden,1700,I,272-285
-criticism,general,,Warton,1774,I,439-341
+criticism,general,,Warton,1774,I,439-441
 criticism,general,,[Eschenburg,1793,V,134-136
 criticism,general,,Southey,1814,II,66
 criticism,general,,B,1818,II,94
@@ -108,7 +108,7 @@ criticism,qualities,observationCharacter,Hughes,1715,I,340-341
 criticism,qualities,observationCharacter,Jacob,1720,I,349-350
 criticism,qualities,observationCharacter,Ogle,1739,I,384-386
 criticism,qualities,observationCharacter,Astrophil,1740,I,387-388
-criticism,qualities,observationCharacter,Warton,1774,I,440
+criticism,qualities,observationCharacter,Warton,1774,I,439-441
 criticism,qualities,observationCharacter,Blake,1809,II,42-46
 criticism,qualities,observationCharacter,D'Israeli,1841,II,231-233
 criticism,qualities,observationCharacter,Hunt,[n.a. 1849],II,279
@@ -167,8 +167,8 @@ criticism,qualities,learning,Wharton,[c. 1687,IV,78-80
 criticism,qualities,learning,Howard,1689,I,262
 criticism,qualities,learning,Dryden,1700,I,272-285
 criticism,qualities,learning,[Hatton,1708,I,296
-criticism,qualities,learning,Grainger,1769,I,431
-criticism,qualities,learning,Henry,1781,I,460
+criticism,qualities,learning,Granger,1769,I,431
+criticism,qualities,learning,Henry,1781,I,459-463
 criticism,qualities,learning,Dyer,[1811],II,53
 criticism,qualities,learning,Nott,1815-16,II,73-80
 criticism,qualities,learning,Sandras,1859,V,69-74
@@ -189,8 +189,8 @@ criticism,qualities,loveNature,Morel,1895,V,102-104
 criticism,qualities,pathos,Unknown,1696,I,268
 criticism,qualities,pathos,Astrophil,1740,I,387-388
 criticism,qualities,pathos,Warton,1762,I,423
-criticism,qualities,pathos,Warton,1774,I,440
-criticism,qualities,pathos,Warton,1782,I,470
+criticism,qualities,pathos,Warton,1774,I,439-441
+criticism,qualities,pathos,Warton,1782,I,470-471
 criticism,qualities,pathos,Drake,1805,II,24
 criticism,qualities,pathos,Trotter,1811,II,56
 criticism,qualities,pathos,Hazlitt,1818,II,98-106
@@ -205,7 +205,7 @@ criticism,qualities,pathos,Furnivall,1873,III,113-114
 criticism,qualities,pathos,Hales,1873,III,115-116
 criticism,qualities,pathos,Arnold,1880,III,127
 criticism,qualities,pathos,Swinburne,1880,III,131-132
-criticism,qualities,prolixity,Pinkerton,1786,I,484
+criticism,qualities,prolixity,Pinkerton,1786,I,484-485
 criticism,qualities,prolixity,Campbell,1819,II,110-113
 criticism,qualities,prolixity,Unknown,1846,II,273
 criticism,qualities,prolixity,Smith,1862,III,65-66
@@ -230,7 +230,7 @@ criticism,qualities,indecencyFrivolity,Dryden,1700,I,272-285
 criticism,qualities,indecencyFrivolity,Montagu,[1713-14],I,329
 criticism,qualities,indecencyFrivolity,Pope,1737,I,382-383
 criticism,qualities,indecencyFrivolity,Yart,1753-6,V,29-30
-criticism,qualities,indecencyFrivolity,Cowper,1781,I,459
+criticism,qualities,indecencyFrivolity,[Cowper,1781,I,459
 criticism,qualities,indecencyFrivolity,Seward,1806,II,28
 criticism,qualities,indecencyFrivolity,Byron,1807,II,29
 criticism,qualities,indecencyFrivolity,Byron,1811,II,52
@@ -295,12 +295,12 @@ criticism,qualities,humourWit,Jacob,1720,I,349-350
 criticism,qualities,humourWit,[Madan,1721,I,362
 criticism,qualities,humourWit,Astrophil,1740,I,387-388
 criticism,qualities,humourWit,Warton,1754,I,409-410
-criticism,qualities,humourWit,Dalrymple(?),1761,I,421
-criticism,qualities,humourWit,Percy,1765,I,427
+criticism,qualities,humourWit,[Dalrymple,1761,I,421
+criticism,qualities,humourWit,Percy,1765,I,426-429
 criticism,qualities,humourWit,Unknown,1772,I,437
-criticism,qualities,humourWit,Warton,1774,I,440
+criticism,qualities,humourWit,Warton,1774,I,439-441
 criticism,qualities,humourWit,Burney,1782,I,465
-criticism,qualities,humourWit,Bell(?),[c. 1785],I,480-481
+criticism,qualities,humourWit,Unknown,[c. 1785?],I,480-481
 criticism,qualities,humourWit,White,1789,IV,98
 criticism,qualities,humourWit,H,1820,II,122-123
 criticism,qualities,humourWit,Hunt,1846,II,269-271
@@ -334,8 +334,8 @@ criticism,qualities,realism,Pope,1728-30,I,370
 criticism,qualities,realism,[Morell,1737,I,381-382
 criticism,qualities,realism,Bancks,1738,I,383
 criticism,qualities,realism,Thomson,1744,I,391
-criticism,qualities,realism,Warton,1774,I,440
-criticism,qualities,realism,Greene,1782,I,466
+criticism,qualities,realism,Warton,1774,I,439-441
+criticism,qualities,realism,[Greene,1782,I,466
 criticism,qualities,realism,Crabbe,1812,II,57-58
 criticism,qualities,realism,Hazlitt,1817,II,87-89
 criticism,qualities,realism,Campbell,1819,II,110-113
@@ -364,7 +364,7 @@ criticism,comparisons,browning,Landor,1846,II,273
 criticism,comparisons,dryden,Wordsworth,1805,II,25-26
 criticism,comparisons,dryden,Unknown,1855,III,28
 criticism,comparisons,morris,Swinburne,1867,III,94
-criticism,comparisons,dunbar,Pinkerton,1786,I,484
+criticism,comparisons,dunbar,Pinkerton,1786,I,484-485
 criticism,comparisons,dunbar,Irving,1804,II,15
 criticism,comparisons,dunbar,Drake,1828,II,168
 criticism,comparisons,dunbar,Scott,1829,II,176
@@ -442,7 +442,7 @@ criticism,verse,thoughtIrregular,Dart,1721,I,358-361
 criticism,verse,thoughtIrregular,Bodmer,1743,V,133
 criticism,verse,thoughtIrregular,Lloyd,1751,I,402
 criticism,verse,thoughtIrregular,Cibber,1753,I,406-407
-criticism,verse,thoughtIrregular,Dalrymple (?),1761,I,421
+criticism,verse,thoughtIrregular,[Dalrymple,1761,I,421
 criticism,verse,thoughtIrregular,Unknown,1777,I,448
 criticism,verse,thoughtIrregular,Unknown,1778,I,453
 criticism,verse,thoughtIrregular,Unknown,1780,I,459
@@ -459,17 +459,17 @@ criticism,verse,praised,Puttenham,[1584-8],I,126
 criticism,verse,praised,Speght,1602,I,169
 criticism,verse,praised,Dekker,[1607],I,179
 criticism,verse,praised,Yalden,1693,I,266
-criticism,verse,praised,Pinkerton,1786,I,485
-criticism,verse,praised,Neve,1789,I,489
+criticism,verse,praised,Pinkerton,1786,I,484-485
+criticism,verse,praised,[Neve,1789,I,488-489
 criticism,verse,praised,Unknown,1707,I,295
 criticism,verse,praised,Thomas,1721,I,356-358
 criticism,verse,praised,[Morell,1737,I,381-382
-criticism,verse,praised,Cibber,1753,I,406
+criticism,verse,praised,Cibber,1753,I,406-407
 criticism,verse,praised,Gray,[1760-1?],I,418-421
-criticism,verse,praised,Warton,1774,I,440
-criticism,verse,praised,Tyrwhitt,1775,I,442-446
-criticism,verse,praised,Henry,1781,I,460
-criticism,verse,praised,Tytler,1783,I,475
+criticism,verse,praised,Warton,1774,I,439-441
+criticism,verse,praised,[Tyrwhitt,1775,I,442-446
+criticism,verse,praised,Henry,1781,I,459-463
+criticism,verse,praised,[Tytler,1783,I,475
 criticism,verse,praised,Unknown,1816,II,85
 criticism,verse,praised,Coleridge,1817,II,85-87
 criticism,verse,praised,Coleridge,1834,II,190-191
@@ -491,8 +491,8 @@ criticism,verse,stanza,Thompson,1757,IV,109
 criticism,verse,decried,Unknown,1855,III,28
 criticism,verse,alliteration,Lindner,1875,V,148
 criticism,verse,finalE,[Morell,1737,I,381-382
-criticism,verse,finalE,Gray,[1760-1?],I,419
-criticism,verse,finalE,Tyrwhitt,1775,I,443
+criticism,verse,finalE,Gray,[1760-1?],I,418-421
+criticism,verse,finalE,[Tyrwhitt,1775,I,442-446
 criticism,verse,finalE,Coleridge,1817,II,85-87
 criticism,verse,finalE,Guest,1838,II,222-224
 criticism,verse,finalE,Clough,1854,III,17
@@ -516,19 +516,19 @@ criticism,verse,thoughtRhythmical,Weymouth,1862,III,66
 criticism,verse,ridingRhyme,Gascoigne,1575,I,111
 criticism,verse,ridingRhyme,Puttenham,[1584-8],I,126
 criticism,verse,ridingRhyme,Thynne,1600,I,166
-criticism,verse,ridingRhyme,Gray,[1760-1?],I,420
+criticism,verse,ridingRhyme,Gray,[1760-1?],I,418-421
 criticism,verse,ridingRhyme,Guest,1838,II,222-224
-criticism,language,pronunciation,Gray,[1760-1],I,418-421
+criticism,language,pronunciation,Gray,[1760-1?],I,418-421
 criticism,language,pronunciation,Unknown,1771,I,436-437
-criticism,language,pronunciation,Tyrwhitt,1778,I,444-445
+criticism,language,pronunciation,[Tyrwhitt,1775,I,442-446
 criticism,language,pronunciation,Adams,1799,I,501
 criticism,language,pronunciation,Ellis,1869-89,III,97-98
 criticism,language,importationDenied,Betham,1544,I,86
 criticism,language,importationDenied,Nashe,1592,I,136
 criticism,language,importationDenied,Johnson,1755,I,410-411
-criticism,language,importationDenied,Tyrwhitt,1775,I,442-443
+criticism,language,importationDenied,[Tyrwhitt,1775,I,442-446
 criticism,language,importationDenied,Warton,1778,I,454
-criticism,language,importationDenied,Pinkerton,1786,I,484
+criticism,language,importationDenied,Pinkerton,1786,I,484-485
 criticism,language,importationDenied,Campbell,1819,II,110-113
 criticism,language,importationDenied,Craik,1851,III,1
 criticism,language,importationDenied,Marsh,1862,III,63-64
@@ -624,12 +624,12 @@ criticism,language,obsoleteRude,Oldmixon,[1712?,I,322-323
 criticism,language,obsoleteRude,[King,1712,IV,82
 criticism,language,obsoleteRude,Unknown,1730,I,373
 criticism,language,obsoleteRude,Unknown,1731,I,373
-criticism,language,obsoleteRude,Dalrymple (?),1761,I,421
+criticism,language,obsoleteRude,[Dalrymple,1761,I,421
 criticism,language,obsoleteRude,Unknown,1763,I,424
 criticism,language,obsoleteRude,Unknown,1772,I,437
 criticism,language,obsoleteRude,Knox,1779,I,457-458
 criticism,language,obsoleteRude,Hayley,1782,I,466
-criticism,language,obsoleteRude,Beattie,1783,I,473
+criticism,language,obsoleteRude,Beattie,1783,I,472-473
 criticism,language,obsoleteRude,Seward,1792,I,494
 criticism,language,obsoleteRude,Ω,1804,II,23
 criticism,language,obsoleteRude,Cockloft,1807,II,30
@@ -644,9 +644,9 @@ criticism,language,,G[ibson],1691,IV,80-81
 criticism,language,,Welsted,1724,I,367
 criticism,language,,[Morell,1737,I,381-382
 criticism,language,,Gray,[1760-1?],I,418-421
-criticism,language,,Tyrwhitt,1775,I,442-446
-criticism,language,,Horne-Tooke,1786,I,486
-criticism,language,,Cassander,1790,I,490-491
+criticism,language,,[Tyrwhitt,1775,I,442-446
+criticism,language,,Tooke,1786,I,486
+criticism,language,,Cassander I,1790,I,490-491
 criticism,language,,Ellis,1801,II,1
 criticism,language,,Sherwen,1811,II,55
 criticism,language,,Boucher,1832,II,184
@@ -682,7 +682,7 @@ criticism,language,corruptedEnglish,Unknown,1824,II,155
 criticism,language,corruptedEnglish,Pope,[1734-6],I,377
 criticism,language,corruptedEnglish,[Oldys,1738,I,383-384
 criticism,language,corruptedEnglish,[Le Blanc,1745,V,24
-criticism,language,corruptedEnglish,Percy,1765,I,427
+criticism,language,corruptedEnglish,Percy,1765,I,426-429
 criticism,language,corruptedEnglish,Warton,1778,I,454
 criticism,language,corruptedEnglish,Unknown,1778,I,451
 criticism,language,corruptedEnglish,Whitaker,1805,II,25-26
@@ -696,7 +696,7 @@ criticism,language,dialects,Garnett,1836,II,205
 criticism,language,notObsoleteRude,Skelton,1507,I,69
 criticism,language,notObsoleteRude,Beaumont,1597,I,145-146
 criticism,language,notObsoleteRude,Cokayne,1658,I,236
-criticism,language,notObsoleteRude,Pinkerton,1785,I,478-479
+criticism,language,notObsoleteRude,Heron,1785,I,478-479
 criticism,language,notObsoleteRude,[Hunt,1823,II,144-145
 criticism,language,notObsoleteRude,Coleridge,1834,II,190-191
 criticism,language,importationMinimised,Warton,1778,I,454-455
